@@ -1,0 +1,2360 @@
+{
+ "date": "2026-12-07",
+ "walk": {
+  "walked": 7108,
+  "with_file": 206,
+  "unparsed": 0,
+  "truncated": 0,
+  "sampled_with_hooks": 100,
+  "lowest_stars_walked": 5952
+ },
+ "hand_read_totals": {
+  "installs_or_fetches_code_local": 9,
+  "installs_only_in_cloud_sessions": 8,
+  "network_call_local": 6,
+  "sends_data_to_another_host": 2,
+  "lasting_change_outside_session": 1,
+  "reads_or_edits_env_or_credential_config": 5,
+  "writes_to_home_folder": 3,
+  "runs_script_from_users_home_folder": 2
+ },
+ "notes": [
+  "Category 10 produced only false matches from path tokenising; the two repositories that name a script outside the repository are under runs_script_from_users_home_folder.",
+  "Categories 1 to 4 are text signals and were not hand read.",
+  "GitHub search returned fewer new repositories per 1,000-result slice than expected, so the walk may have skipped some.",
+  "Per-repository rows name repositories; publish totals only."
+ ],
+ "repositories": [
+  {
+   "repo": "openclaw/openclaw",
+   "stars": 395810,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "000",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "000",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "react/react",
+   "stars": 252501,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "JavaScript",
+   "n": "001",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "001",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 3,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "stars": 213413,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "002",
+   "categories_text_signal": [
+    "6 network"
+   ],
+   "hand": [
+    "network_call_local",
+    "sends_data_to_another_host"
+   ],
+   "stay_safe": {
+    "n": "002",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 3,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "pbakaus/impeccable",
+   "stars": 123502,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Rust",
+   "n": "003",
+   "categories_text_signal": [
+    "6 network"
+   ],
+   "hand": [
+    "installs_or_fetches_code_local",
+    "network_call_local"
+   ],
+   "stay_safe": {
+    "n": "003",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 3
+   }
+  },
+  {
+   "repo": "supabase/supabase",
+   "stars": 115965,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "004",
+   "categories_text_signal": [
+    "4 checks",
+    "5 install"
+   ],
+   "hand": [
+    "installs_only_in_cloud_sessions"
+   ],
+   "stay_safe": {
+    "n": "004",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "ruvnet/RuView",
+   "stars": 106415,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Rust",
+   "n": "005",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "005",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 3,
+    "hooks_reported": true,
+    "hook_observations": 12
+   }
+  },
+  {
+   "repo": "Stirling-Tools/Stirling-PDF",
+   "stars": 98335,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "006",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "006",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "oven-sh/bun",
+   "stars": 97360,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Rust",
+   "n": "007",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "007",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "stars": 97052,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "008",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "4 checks",
+    "8 outside",
+    "10 missing"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "008",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "modelcontextprotocol/servers",
+   "stars": 92631,
+   "archived": false,
+   "pushed": "2026-12-05",
+   "language": "TypeScript",
+   "n": "009",
+   "categories_text_signal": [
+    "6 network"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "009",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "ruvnet/ruflo",
+   "stars": 83090,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "010",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "5 install",
+    "6 network",
+    "8 outside",
+    "9 secrets"
+   ],
+   "hand": [
+    "installs_or_fetches_code_local",
+    "reads_or_edits_env_or_credential_config",
+    "writes_to_home_folder"
+   ],
+   "stay_safe": {
+    "n": "010",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 4,
+    "hooks_reported": true,
+    "hook_observations": 13
+   }
+  },
+  {
+   "repo": "tw93/Mole",
+   "stars": 77506,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Shell",
+   "n": "011",
+   "categories_text_signal": [
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "011",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "apache/superset",
+   "stars": 75829,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "012",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "012",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "cline/cline",
+   "stars": 72104,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "013",
+   "categories_text_signal": [
+    "6 network",
+    "8 outside"
+   ],
+   "hand": [
+    "installs_only_in_cloud_sessions"
+   ],
+   "stay_safe": {
+    "n": "013",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "code-yeongyu/oh-my-openagent",
+   "stars": 71356,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "014",
+   "categories_text_signal": [
+    "4 checks",
+    "5 install",
+    "8 outside",
+    "9 secrets"
+   ],
+   "hand": [
+    "installs_or_fetches_code_local",
+    "reads_or_edits_env_or_credential_config"
+   ],
+   "stay_safe": {
+    "n": "014",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "stars": 69726,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "HTML",
+   "n": "015",
+   "categories_text_signal": [
+    "1 notify"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "015",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "network_access",
+     "saved_approval"
+    ],
+    "gaps": 4,
+    "hooks_reported": true,
+    "hook_observations": 30
+   }
+  },
+  {
+   "repo": "concord-net/FlClash",
+   "stars": 67981,
+   "archived": false,
+   "pushed": "2026-11-26",
+   "language": "Dart",
+   "n": "016",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "016",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "meta/docusaurus",
+   "stars": 66867,
+   "archived": false,
+   "pushed": "2026-12-04",
+   "language": "TypeScript",
+   "n": "017",
+   "categories_text_signal": [
+    "2 guard",
+    "6 network"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "017",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "webpack/webpack",
+   "stars": 66035,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "JavaScript",
+   "n": "018",
+   "categories_text_signal": [
+    "8 outside"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "018",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "tw93/Pake",
+   "stars": 64299,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Rust",
+   "n": "019",
+   "categories_text_signal": [
+    "3 context",
+    "4 checks",
+    "5 install",
+    "6 network",
+    "8 outside"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "019",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "twentyhq/twenty",
+   "stars": 61983,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "020",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "020",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "bmad-code-org/BMAD-METHOD",
+   "stars": 56321,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "021",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "021",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 4
+   }
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "stars": 55997,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "022",
+   "categories_text_signal": [
+    "8 outside"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "022",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "jesseduffield/lazydocker",
+   "stars": 53600,
+   "archived": false,
+   "pushed": "2026-11-15",
+   "language": "Go",
+   "n": "023",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "023",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "astral-sh/ruff",
+   "stars": 51926,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Rust",
+   "n": "024",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "024",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "tldraw/tldraw",
+   "stars": 51766,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "025",
+   "categories_text_signal": [
+    "2 guard",
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "025",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 3,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "Homebrew/brew",
+   "stars": 50534,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Ruby",
+   "n": "026",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "026",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "prisma/orm",
+   "stars": 47845,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "027",
+   "categories_text_signal": [
+    "4 checks",
+    "5 install",
+    "6 network",
+    "7 lasting"
+   ],
+   "hand": [
+    "installs_or_fetches_code_local",
+    "network_call_local"
+   ],
+   "stay_safe": {
+    "n": "027",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 3
+   }
+  },
+  {
+   "repo": "streamlit/streamlit",
+   "stars": 46681,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "028",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "028",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 3,
+    "hooks_reported": true,
+    "hook_observations": 3
+   }
+  },
+  {
+   "repo": "payloadcms/payload",
+   "stars": 46169,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "029",
+   "categories_text_signal": [
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "029",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "network_access",
+     "saved_approval"
+    ],
+    "gaps": 3,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "Donchitos/Claude-Code-Game-Studios",
+   "stars": 42474,
+   "archived": false,
+   "pushed": "2026-11-09",
+   "language": "Shell",
+   "n": "030",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "6 network",
+    "8 outside",
+    "10 missing"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "030",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 15
+   }
+  },
+  {
+   "repo": "PostHog/posthog",
+   "stars": 41420,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "031",
+   "categories_text_signal": [
+    "5 install",
+    "8 outside",
+    "9 secrets"
+   ],
+   "hand": [
+    "installs_only_in_cloud_sessions",
+    "reads_or_edits_env_or_credential_config"
+   ],
+   "stay_safe": {
+    "n": "031",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 3
+   }
+  },
+  {
+   "repo": "HKUDS/LightRAG",
+   "stars": 41062,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "032",
+   "categories_text_signal": [
+    "5 install"
+   ],
+   "hand": [
+    "installs_only_in_cloud_sessions"
+   ],
+   "stay_safe": {
+    "n": "032",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "videojs/video.js",
+   "stars": 40297,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "033",
+   "categories_text_signal": [
+    "5 install"
+   ],
+   "hand": [
+    "installs_or_fetches_code_local"
+   ],
+   "stay_safe": {
+    "n": "033",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "The-Vibe-Company/quivr",
+   "stars": 39675,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Go",
+   "n": "034",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "034",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "TriliumNext/Trilium",
+   "stars": 39356,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "035",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "035",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "Dokploy/dokploy",
+   "stars": 38945,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "036",
+   "categories_text_signal": [
+    "5 install",
+    "9 secrets"
+   ],
+   "hand": [
+    "installs_or_fetches_code_local",
+    "reads_or_edits_env_or_credential_config"
+   ],
+   "stay_safe": {
+    "n": "036",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "directus/directus",
+   "stars": 38878,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "037",
+   "categories_text_signal": [
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "037",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 3
+   }
+  },
+  {
+   "repo": "jdx/mise",
+   "stars": 36853,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Rust",
+   "n": "038",
+   "categories_text_signal": [
+    "3 context",
+    "8 outside"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "038",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 11
+   }
+  },
+  {
+   "repo": "topoteretes/cognee",
+   "stars": 33884,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "039",
+   "categories_text_signal": [
+    "3 context"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "039",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "telegramdesktop/tdesktop",
+   "stars": 33833,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "C++",
+   "n": "040",
+   "categories_text_signal": [
+    "5 install"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "040",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "onyx-dot-app/onyx",
+   "stars": 33710,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "041",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "4 checks",
+    "6 network"
+   ],
+   "hand": [
+    "network_call_local"
+   ],
+   "stay_safe": {
+    "n": "041",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 6
+   }
+  },
+  {
+   "repo": "actualbudget/actual",
+   "stars": 30755,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "042",
+   "categories_text_signal": [
+    "2 guard",
+    "4 checks",
+    "5 install",
+    "10 missing"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "042",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 8
+   }
+  },
+  {
+   "repo": "gastownhall/beads",
+   "stars": 29460,
+   "archived": false,
+   "pushed": "2026-12-06",
+   "language": "Go",
+   "n": "043",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "6 network"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "043",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "mlflow/mlflow",
+   "stars": 29128,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "044",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "6 network"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "044",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 6
+   }
+  },
+  {
+   "repo": "reflex-dev/reflex",
+   "stars": 29087,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "045",
+   "categories_text_signal": [
+    "5 install",
+    "6 network"
+   ],
+   "hand": [
+    "installs_only_in_cloud_sessions"
+   ],
+   "stay_safe": {
+    "n": "045",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "promptfoo/promptfoo",
+   "stars": 28116,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "046",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "046",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "agentskills/agentskills",
+   "stars": 27970,
+   "archived": false,
+   "pushed": "2026-11-04",
+   "language": "Python",
+   "n": "047",
+   "categories_text_signal": [
+    "5 install"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "047",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "PrefectHQ/prefect",
+   "stars": 24298,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "048",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "048",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "coleam00/Archon",
+   "stars": 24082,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "049",
+   "categories_text_signal": [
+    "6 network"
+   ],
+   "hand": [
+    "network_call_local",
+    "sends_data_to_another_host"
+   ],
+   "stay_safe": {
+    "n": "049",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 4
+   }
+  },
+  {
+   "repo": "JanDeDobbeleer/oh-my-posh",
+   "stars": 23839,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Go",
+   "n": "050",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "4 checks",
+    "5 install"
+   ],
+   "hand": [
+    "installs_or_fetches_code_local"
+   ],
+   "stay_safe": {
+    "n": "050",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "voyager-crew/voyager",
+   "stars": 20870,
+   "archived": false,
+   "pushed": "2026-12-06",
+   "language": "TypeScript",
+   "n": "051",
+   "categories_text_signal": [
+    "2 guard",
+    "4 checks",
+    "8 outside"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "051",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 3,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "Foundry376/Mailspring",
+   "stars": 18059,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "052",
+   "categories_text_signal": [
+    "2 guard",
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "052",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "ben-manes/caffeine",
+   "stars": 17958,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Java",
+   "n": "053",
+   "categories_text_signal": [
+    "2 guard",
+    "6 network",
+    "8 outside"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "053",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "coder/coder",
+   "stars": 17590,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Go",
+   "n": "054",
+   "categories_text_signal": [
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "054",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "consolelabs/hidden",
+   "stars": 15751,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Swift",
+   "n": "055",
+   "categories_text_signal": [
+    "2 guard",
+    "6 network",
+    "8 outside"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "055",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "ag-grid/ag-grid",
+   "stars": 15709,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "056",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "4 checks",
+    "5 install",
+    "6 network",
+    "7 lasting",
+    "8 outside"
+   ],
+   "hand": [
+    "installs_only_in_cloud_sessions",
+    "network_call_local",
+    "writes_to_home_folder"
+   ],
+   "stay_safe": {
+    "n": "056",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "network_access",
+     "saved_approval"
+    ],
+    "gaps": 4,
+    "hooks_reported": true,
+    "hook_observations": 8
+   }
+  },
+  {
+   "repo": "adobe/react-spectrum",
+   "stars": 16116,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "057",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "057",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "open-metadata/OpenMetadata",
+   "stars": 15974,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Java",
+   "n": "058",
+   "categories_text_signal": [
+    "2 guard",
+    "4 checks",
+    "10 missing"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "058",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 8
+   }
+  },
+  {
+   "repo": "peach-mitao/peach",
+   "stars": 15666,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "059",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "059",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 5
+   }
+  },
+  {
+   "repo": "mindfold-ai/Trellis",
+   "stars": 15201,
+   "archived": false,
+   "pushed": "2026-09-29",
+   "language": "TypeScript",
+   "n": "060",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "060",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 6
+   }
+  },
+  {
+   "repo": "mnfst/awesome-free-llm-apis",
+   "stars": 14844,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "JavaScript",
+   "n": "061",
+   "categories_text_signal": [
+    "2 guard",
+    "6 network"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "061",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "fathah/hermes-desktop",
+   "stars": 14685,
+   "archived": false,
+   "pushed": "2026-12-03",
+   "language": "TypeScript",
+   "n": "062",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "062",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "datahub-project/datahub",
+   "stars": 13059,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "063",
+   "categories_text_signal": [
+    "2 guard"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "063",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "network_access",
+     "saved_approval"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "neilsonnn/image-blaster",
+   "stars": 12935,
+   "archived": false,
+   "pushed": "2026-05-15",
+   "language": "TypeScript",
+   "n": "064",
+   "categories_text_signal": [
+    "9 secrets"
+   ],
+   "hand": [
+    "reads_or_edits_env_or_credential_config"
+   ],
+   "stay_safe": {
+    "n": "064",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "trailhq/Trail-Code",
+   "stars": 11682,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "065",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "065",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "yugabyte/yugabyte-db",
+   "stars": 10688,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "C",
+   "n": "066",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "066",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 3,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "woocommerce/woocommerce",
+   "stars": 10622,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "PHP",
+   "n": "067",
+   "categories_text_signal": [
+    "2 guard"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "067",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 3,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "FalkorDB/FalkorDB",
+   "stars": 10585,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Rust",
+   "n": "068",
+   "categories_text_signal": [
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "068",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "anthropics/claude-code-action",
+   "stars": 10233,
+   "archived": false,
+   "pushed": "2026-12-05",
+   "language": "TypeScript",
+   "n": "069",
+   "categories_text_signal": [
+    "4 checks",
+    "5 install"
+   ],
+   "hand": [
+    "installs_or_fetches_code_local"
+   ],
+   "stay_safe": {
+    "n": "069",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "gitkraken/vscode-gitlens",
+   "stars": 9986,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "070",
+   "categories_text_signal": [
+    "2 guard",
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "070",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 6
+   }
+  },
+  {
+   "repo": "wealthfolio/wealthfolio",
+   "stars": 9926,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Rust",
+   "n": "071",
+   "categories_text_signal": [
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "071",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "LNPANDY/NX2Apple",
+   "stars": 9460,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Swift",
+   "n": "072",
+   "categories_text_signal": [
+    "6 network",
+    "7 lasting"
+   ],
+   "hand": [
+    "lasting_change_outside_session"
+   ],
+   "stay_safe": {
+    "n": "072",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "kunchenguid/firstmate",
+   "stars": 9348,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Shell",
+   "n": "073",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "6 network",
+    "8 outside"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "073",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 10
+   }
+  },
+  {
+   "repo": "mikro-orm/mikro-orm",
+   "stars": 9284,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "074",
+   "categories_text_signal": [
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "074",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "redis/RedisInsight",
+   "stars": 8958,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "075",
+   "categories_text_signal": [
+    "3 context"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "075",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "anthropics/claude-agent-sdk-python",
+   "stars": 8740,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "076",
+   "categories_text_signal": [
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "076",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "getsentry/sentry-javascript",
+   "stars": 8802,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "077",
+   "categories_text_signal": [
+    "4 checks",
+    "5 install"
+   ],
+   "hand": [
+    "installs_only_in_cloud_sessions"
+   ],
+   "stay_safe": {
+    "n": "077",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "mongodb/mongo-go-driver",
+   "stars": 8549,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Go",
+   "n": "078",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "078",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "meshtastic/firmware",
+   "stars": 8703,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "C++",
+   "n": "079",
+   "categories_text_signal": [
+    "4 checks",
+    "5 install",
+    "6 network",
+    "8 outside"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "079",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "meta/facebook-ios-sdk",
+   "stars": 8123,
+   "archived": false,
+   "pushed": "2026-12-03",
+   "language": "Swift",
+   "n": "080",
+   "categories_text_signal": [
+    "4 checks",
+    "5 install"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "080",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 4
+   }
+  },
+  {
+   "repo": "webiny/webiny-js",
+   "stars": 8060,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "081",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "081",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "turbot/steampipe",
+   "stars": 8030,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Go",
+   "n": "082",
+   "categories_text_signal": [
+    "8 outside"
+   ],
+   "hand": [
+    "runs_script_from_users_home_folder"
+   ],
+   "stay_safe": {
+    "n": "082",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 3
+   }
+  },
+  {
+   "repo": "mnfst/llm-gateway",
+   "stars": 7685,
+   "archived": false,
+   "pushed": "2026-12-06",
+   "language": "TypeScript",
+   "n": "083",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "083",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "EcoPasteHub/EcoPaste",
+   "stars": 7676,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Rust",
+   "n": "084",
+   "categories_text_signal": [
+    "2 guard",
+    "3 context",
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "084",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 6
+   }
+  },
+  {
+   "repo": "FlorianBruniaux/claude-code-ultimate-guide",
+   "stars": 7643,
+   "archived": false,
+   "pushed": "2026-12-02",
+   "language": "Python",
+   "n": "085",
+   "categories_text_signal": [
+    "1 notify",
+    "2 guard",
+    "3 context",
+    "4 checks",
+    "5 install",
+    "6 network",
+    "7 lasting",
+    "8 outside",
+    "9 secrets"
+   ],
+   "hand": [
+    "installs_or_fetches_code_local",
+    "writes_to_home_folder",
+    "runs_script_from_users_home_folder"
+   ],
+   "stay_safe": {
+    "n": "085",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 8
+   }
+  },
+  {
+   "repo": "ArcReel/ArcReel",
+   "stars": 7269,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "086",
+   "categories_text_signal": [
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "086",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "network_access",
+     "saved_approval"
+    ],
+    "gaps": 3,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "joe-bell/cva",
+   "stars": 6922,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "TypeScript",
+   "n": "087",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "087",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "TalAter/annyang",
+   "stars": 6816,
+   "archived": false,
+   "pushed": "2026-10-29",
+   "language": "TypeScript",
+   "n": "088",
+   "categories_text_signal": [
+    "2 guard",
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "088",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "jihe520/MathModelAgent",
+   "stars": 6486,
+   "archived": false,
+   "pushed": "2026-12-06",
+   "language": "TeX",
+   "n": "089",
+   "categories_text_signal": [
+    "2 guard",
+    "4 checks",
+    "5 install"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "089",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "apache/iotdb",
+   "stars": 6441,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Java",
+   "n": "090",
+   "categories_text_signal": [
+    "8 outside"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "090",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "Q00/ouroboros",
+   "stars": 6417,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "091",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "091",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "PlotJuggler/PlotJuggler",
+   "stars": 6375,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "C++",
+   "n": "092",
+   "categories_text_signal": [
+    "3 context",
+    "6 network"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "092",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "drona23/claude-token-efficient",
+   "stars": 6255,
+   "archived": false,
+   "pushed": "2026-06-16",
+   "language": "Python",
+   "n": "093",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "093",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "dlt-hub/dlt",
+   "stars": 6190,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "094",
+   "categories_text_signal": [
+    "3 context",
+    "6 network",
+    "9 secrets"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "094",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 3
+   }
+  },
+  {
+   "repo": "zammad/zammad",
+   "stars": 6180,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Ruby",
+   "n": "095",
+   "categories_text_signal": [
+    "3 context"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "095",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 3
+   }
+  },
+  {
+   "repo": "UfoMiao/zcf",
+   "stars": 6059,
+   "archived": false,
+   "pushed": "2026-11-21",
+   "language": "TypeScript",
+   "n": "096",
+   "categories_text_signal": [
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "096",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  },
+  {
+   "repo": "Giskard-AI/giskard-oss",
+   "stars": 5994,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "097",
+   "categories_text_signal": [
+    "2 guard",
+    "4 checks"
+   ],
+   "hand": [],
+   "stay_safe": {
+    "n": "097",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 2,
+    "hooks_reported": true,
+    "hook_observations": 3
+   }
+  },
+  {
+   "repo": "ForeactLabs/OpenExecutive",
+   "stars": 5875,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "098",
+   "categories_text_signal": [
+    "2 guard",
+    "4 checks",
+    "5 install"
+   ],
+   "hand": [
+    "installs_only_in_cloud_sessions"
+   ],
+   "stay_safe": {
+    "n": "098",
+    "exit": 2,
+    "rules": [
+     "configured_program",
+     "saved_approval"
+    ],
+    "gaps": 3,
+    "hooks_reported": true,
+    "hook_observations": 2
+   }
+  },
+  {
+   "repo": "areal-project/AReaL",
+   "stars": 5953,
+   "archived": false,
+   "pushed": "2026-12-07",
+   "language": "Python",
+   "n": "099",
+   "categories_text_signal": [],
+   "hand": [],
+   "stay_safe": {
+    "n": "099",
+    "exit": 2,
+    "rules": [
+     "configured_program"
+    ],
+    "gaps": 1,
+    "hooks_reported": true,
+    "hook_observations": 1
+   }
+  }
+ ]
+}
